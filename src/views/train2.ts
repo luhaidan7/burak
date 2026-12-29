@@ -8,3 +8,10 @@
  - Error handlings:
  
 */
+
+/* 
+   Traditional Api
+   Rest Api
+   Graph Api
+   ...
+*/
