@@ -1,3 +1,57 @@
+/* TASK O:
+
+Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
+Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
+
+MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
+
+Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 hamda 35
+Qolganlari nested bo'lib yoki type'lari number emas. */
+
+function calculateSumOfNumbers(arr: any[]) {
+  let sum = 0;
+
+  for (const element of arr) {
+    if (typeof element === "number") {
+      sum += element;
+    }
+  }
+
+  return sum;
+}
+
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*
 TASK N:
 
@@ -6,7 +60,7 @@ Shunday function yozing, u string qabul qilsin va string palindrom yani togri oq
 MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
 */
 
-
+/*
 function palindromCheck(soz: string) {
   const teskari = soz.split("").reverse().join("");
   return soz === teskari;
@@ -16,7 +70,7 @@ console.log(palindromCheck("dad"));
 console.log(palindromCheck("son"));
 console.log(palindromCheck("7117"));
 
-
+*/
 
 
 
