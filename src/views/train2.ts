@@ -1,0 +1,10 @@
+/* Project Standards:
+ - Logging standards
+ - Naming standards:
+    function, method, variable => CAMEL case        goHome
+    class => PASCAL                                 MemberService
+    folder => KEBAB
+    css => SNAKE
+ - Error handlings:
+ 
+*/
