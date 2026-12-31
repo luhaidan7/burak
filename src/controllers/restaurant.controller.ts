@@ -3,13 +3,13 @@ import {T} from "../libs/types/common";
 import MemberService from "../models/member.service";
 import{ LoginInput, MemberInput } from "../libs/types/member";
 import { MemberType } from "../libs/enums/member.enum";
+import Errors from "../libs/types/Errors";
 
 const restaurantController: T = {}
 restaurantController.goHome = (req: Request, res: Response) => {
     try {
         console.log('goHome');
         res.end("Home Page");
-        // send | json | redirect | end | render
     } catch (err) {
         console.log('Error, goHome', err);
     }
@@ -43,9 +43,12 @@ restaurantController.processLogin = async (req: Request, res: Response) => {
         const result = await memberService.processLogin(input);
 
         res.send(result);
-    } catch (err) {
+    } catch (err) { //shuni pasidan
         console.log('Error, processLogin', err);
-        res.send(err);
+        if (err instanceof Errors) res.status(err.code).json(err);
+        else res.status(500).json({ code: 500, message: "Something went wrong!" });
+       res.send(err);
+       
     }
 };
 
@@ -63,7 +66,7 @@ restaurantController.processSignup = async (req: Request, res: Response) => {
         res.send(result);
     } catch (err) {
         console.log('Error, processSignup', err);
-        res.end(err);
+        res.send(err);
     }
 };
 
