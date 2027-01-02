@@ -15,3 +15,8 @@
    Graph Api
    ...
 */
+
+/* 
+   Traditional FD => BSSR     => EJS
+   Modern FD      => SPA      => REACT
+*/
